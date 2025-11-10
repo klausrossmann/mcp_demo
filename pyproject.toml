@@ -1,0 +1,17 @@
+[project]
+name = "mcp-weather"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.72.0",
+    "fastmcp>=2.13.0.2",
+    "httpx>=0.28.1",
+    "jupyter>=1.1.1",
+    "langchain-ollama>=1.0.0",
+    "mcp-use>=1.4.0",
+    "mcp[cli]>=1.20.0",
+    "ollama>=0.6.0",
+    "python-dotenv>=1.2.1",
+]
